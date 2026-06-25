@@ -1,5 +1,5 @@
 # eggs
-This is a my application project of my imagination. 
+This is an application project of my imagination. 
 
 Topic:SVG 
 
@@ -7,3 +7,5 @@ An ```<ellipse>``` is just like a ```<circle>```, except we can choose different
 
 [Source](https://www.joshwcomeau.com/svg/friendly-introduction-to-svg/)
 
+## Visual
+3 eggs in a bag
